@@ -15,3 +15,4 @@ This task list will be updated as new requests are made.
     - [ ] Add Slash tree
     - [ ] Make ohyesium actually obtainable
     - [ ] Add ohyesium walls
+    - [ ] Add empowered ohnoium
