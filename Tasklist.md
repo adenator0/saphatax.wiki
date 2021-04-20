@@ -7,6 +7,7 @@ This task list will be updated as new requests are made.
     - [x] Fix Wrath of Everything
         - [x] Screen shake
         - [x] Recoil
+    - [ ] Fix locations of everything
 - [ ] v0.2
     - [ ] Revamp effects
     - [ ] Add Siege tree
