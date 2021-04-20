@@ -12,7 +12,6 @@ This task list will be updated as new requests are made.
     - [ ] Revamp effects
     - [ ] Add Siege tree
     - [ ] Add depleted ohnoium walls
-    - [ ] Add more elite units
     - [ ] Add Slash tree
     - [ ] Make ohyesium actually obtainable
     - [ ] Add ohyesium walls
