@@ -12,5 +12,5 @@ This task list will be updated as new requests are made.
     - [ ] Revamp effects
     - [ ] Add Siege tree
     - [ ] Add depleted ohnoium walls
-    - [ ] Finish Search (elite mono) tree
+    - [ ] Add more elite units
     - [ ] Add Slash tree
