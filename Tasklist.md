@@ -4,9 +4,9 @@ This task list will be updated as new requests are made.
 ***
 
 - [ ] v0.1
-    - [ ] Fix Wrath of Everything
-        - [ ] Screen shake
-        - [ ] Recoil
+    - [x] Fix Wrath of Everything
+        - [x] Screen shake
+        - [x] Recoil
 - [ ] v0.2
     - [ ] Revamp effects
     - [ ] Add Siege tree
