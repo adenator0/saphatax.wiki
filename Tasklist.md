@@ -14,3 +14,5 @@ This task list will be updated as new requests are made.
     - [ ] Add depleted ohnoium walls
     - [ ] Add more elite units
     - [ ] Add Slash tree
+    - [ ] Make ohyesium actually obtainable
+    - [ ] Add ohyesium walls
