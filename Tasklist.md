@@ -12,3 +12,4 @@ This task list will be updated as new requests are made.
     - [ ] Add Siege tree
     - [ ] Add depleted ohnoium walls
     - [ ] Finish Search (elite mono) tree
+    - [ ] Add Slash tree
