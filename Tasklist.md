@@ -13,6 +13,7 @@ This task list will be updated as new requests are made.
     - [ ] Please give reality glitcher an actual build cost
     - [ ] Add Siege
     - [ ] Add temporary unit factory
+    - [ ] Nerf Stereo
 - [ ] v0.2
     - [ ] Revamp effects
     - [ ] Add more of Siege tree
