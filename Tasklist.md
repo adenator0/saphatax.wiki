@@ -11,9 +11,11 @@ This task list will be updated as new requests are made.
     - [ ] Please give motion generator an actual build cost
     - [ ] Nerf lead bolter
     - [ ] Please give reality glitcher an actual build cost
+    - [ ] Add Siege
+    - [ ] Add temporary unit factory
 - [ ] v0.2
     - [ ] Revamp effects
-    - [ ] Add Siege tree
+    - [ ] Add more of Siege tree
     - [ ] Add depleted ohnoium walls
     - [ ] Add Slash tree
     - [ ] Make ohyesium actually obtainable
