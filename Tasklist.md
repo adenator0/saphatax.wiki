@@ -14,6 +14,7 @@ This task list will be updated as new requests are made.
     - [ ] Add Siege
     - [ ] Add temporary unit factory
     - [ ] Nerf Stereo
+    - [ ] Add Blossom (T3 Seed)
 - [ ] v0.2
     - [ ] Revamp effects
     - [ ] Add more of Siege tree
@@ -22,3 +23,4 @@ This task list will be updated as new requests are made.
     - [ ] Make ohyesium actually obtainable
     - [ ] Add ohyesium walls
     - [ ] Add empowered ohnoium
+    - [ ] Add more of Seed tree
