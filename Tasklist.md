@@ -8,6 +8,9 @@ This task list will be updated as new requests are made.
         - [x] Screen shake
         - [x] Recoil
     - [x] Fix motion generator
+    - [ ] Please give motion generator an actual build cost
+    - [ ] Nerf lead bolter
+    - [ ] Please give reality glitcher an actual build cost
 - [ ] v0.2
     - [ ] Revamp effects
     - [ ] Add Siege tree
