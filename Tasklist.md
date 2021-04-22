@@ -14,8 +14,8 @@ This task list will be updated as new requests are made.
     - [ ] Add Siege
     - [ ] Add temporary unit factory
     - [ ] Nerf Stereo
-    - [ ] Add Slash
-    - [ ] Add Blossom (T3 Seed)
+    - [x] Add Slash
+    - [x] Add Blossom (T3 Seed)
     - [ ] Make ohyesium actually obtainable
     - [ ] Add refined ohnoium and refined ohyesium
     - [ ] Add neutralite and liquid neutralite
