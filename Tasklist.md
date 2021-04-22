@@ -8,9 +8,9 @@ This task list will be updated as new requests are made.
         - [x] Screen shake
         - [x] Recoil
     - [x] Fix motion generator
-    - [ ] Please give motion generator an actual build cost
-    - [ ] Nerf lead bolter
-    - [ ] Please give reality glitcher an actual build cost
+    - [x] Please give motion generator an actual build cost
+    - [x] Nerf lead bolter
+    - [x] Please give reality glitcher an actual build cost
     - [ ] Add Siege
     - [ ] Add temporary unit factory
     - [ ] Nerf Stereo
