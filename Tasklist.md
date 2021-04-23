@@ -21,6 +21,7 @@ This task list will be updated as new requests are made.
     - [ ] Add neutralite and liquid neutralite
     - [x] Add uranium to environment
     - [x] Replace Blaster (shotgun unit) with Spread (also shotgun unit)
+    - [ ] Add Uranium Gun
 - [ ] v0.2
     - [ ] Revamp effects
     - [ ] Add more of Siege tree
