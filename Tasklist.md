@@ -17,7 +17,7 @@ This task list will be updated as new requests are made.
     - [x] Add Slash
     - [x] Add Blossom (T3 Seed)
     - [ ] Make ohyesium actually obtainable
-    - [ ] Add refined ohnoium and refined ohyesium
+    - [x] Add refined ohnoium and refined ohyesium
     - [ ] Add neutralite and liquid neutralite
     - [x] Add uranium to environment
     - [x] Replace Blaster (shotgun unit) with Spread (also shotgun unit)
