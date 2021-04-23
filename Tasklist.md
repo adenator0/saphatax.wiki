@@ -12,7 +12,7 @@ This task list will be updated as new requests are made.
     - [x] Nerf lead bolter
     - [x] Please give reality glitcher an actual build cost
     - [x] Add Siege
-    - [ ] Add temporary unit factory
+    - [x] Add temporary unit factory
     - [x] Nerf Stereo
     - [x] Add Slash
     - [x] Add Blossom (T3 Seed)
