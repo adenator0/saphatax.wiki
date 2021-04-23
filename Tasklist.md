@@ -20,6 +20,7 @@ This task list will be updated as new requests are made.
     - [ ] Add refined ohnoium and refined ohyesium
     - [ ] Add neutralite and liquid neutralite
     - [ ] Add uranium to environment
+    - [ ] Replace Blaster (shotgun unit) with Spread (also shotgun unit)
 - [ ] v0.2
     - [ ] Revamp effects
     - [ ] Add more of Siege tree
