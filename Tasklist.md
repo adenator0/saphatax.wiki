@@ -11,9 +11,9 @@ This task list will be updated as new requests are made.
     - [x] Please give motion generator an actual build cost
     - [x] Nerf lead bolter
     - [x] Please give reality glitcher an actual build cost
-    - [ ] Add Siege
+    - [x] Add Siege
     - [ ] Add temporary unit factory
-    - [ ] Nerf Stereo
+    - [x] Nerf Stereo
     - [x] Add Slash
     - [x] Add Blossom (T3 Seed)
     - [ ] Make ohyesium actually obtainable
