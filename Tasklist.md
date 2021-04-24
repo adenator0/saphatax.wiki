@@ -16,14 +16,14 @@ This task list will be updated as new requests are made.
     - [x] Nerf Stereo
     - [x] Add Slash
     - [x] Add Blossom (T3 Seed)
-    - [ ] Make ohyesium actually obtainable
+    - [x] Make ohyesium actually obtainable
     - [x] Add refined ohnoium and refined ohyesium
     - [x] Add neutralite and liquid neutralite
     - [x] Add uranium to environment
     - [x] Replace Blaster (shotgun unit) with Spread (also shotgun unit)
     - [x] Add Gammacaster
     - [x] Add Launcher
-    - [ ] Add Solarblaster
+    - [x] Add Solarblaster
 - [ ] v0.2
     - [ ] Revamp effects
     - [ ] Add more of Siege tree
