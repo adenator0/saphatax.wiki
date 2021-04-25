@@ -4,6 +4,7 @@ This task list will be updated as new requests are made.
 ***
 
 - [ ] v0.2
+    - [ ] _**Add units to vanilla factories**_
     - [ ] Revamp effects
     - [ ] Add more of Siege tree
     - [ ] Add depleted ohnoium walls
@@ -16,3 +17,4 @@ This task list will be updated as new requests are made.
     - [ ] Add fourth iteration core
     - [ ] Add Shortsword
     - [ ] Add Outbreak
+    - [ ] Fix size of sound wave sprite
