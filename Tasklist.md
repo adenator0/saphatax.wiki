@@ -32,3 +32,4 @@ This task list will be updated as new requests are made.
     - [ ] Add ohyesium walls
     - [ ] Add empowered ohnoium
     - [ ] Add more of Seed tree
+    - [ ] Add Gooper
