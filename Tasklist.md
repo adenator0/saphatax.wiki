@@ -18,3 +18,5 @@ This task list will be updated as new requests are made.
     - [ ] Add Shortsword
     - [ ] Add Outbreak
     - [ ] Fix size of sound wave sprite
+    - [ ] Add Orbiter
+    - [ ] Add Remote
