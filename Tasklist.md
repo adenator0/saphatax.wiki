@@ -21,3 +21,4 @@ This task list will be updated as new requests are made.
     - [ ] Add Orbiter
     - [x] Add Remote
     - [x] Add Explosion drill
+    - [ ] Add Omegapress
