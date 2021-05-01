@@ -14,8 +14,8 @@ This task list will be updated as new requests are made.
     - [ ] Add more of Seed tree
     - [ ] Add Gooper
     - [ ] Add Zero Point Hypercoolant
-    - [ ] Add fourth iteration core
-    - [ ] Add Shortsword
+    - [x] Add Core: Talarus
+    - [x] Add Shortsword
     - [ ] Add Outbreak
     - [ ] Fix size of sound wave sprite
     - [ ] Add Orbiter
