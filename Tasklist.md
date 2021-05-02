@@ -21,4 +21,8 @@ This task list will be updated as new requests are made.
     - [ ] Add Orbiter
     - [x] Add Remote
     - [x] Add Explosion drill
-    - [ ] Add Omegapress
+    - [ ] Add Magnamatus Press
+    - [ ] Add Magnamatus
+    - [ ] Add Magnamatus Unpacker
+    - [ ] Add Magnamatus Solidifier
+    - [ ] Add Magnitius
