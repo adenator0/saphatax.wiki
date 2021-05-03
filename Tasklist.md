@@ -40,3 +40,17 @@ This task list will be updated as new requests are made.
         * "Abandoned because it was too strong. Serves as a great wall however."
         * Can be made in regular gameplay
         * Just a wall with the appearance of original Wrath of Everything
+    - [ ] Add Biter tree
+        * Primarily uses sap bullet types
+        - [ ] T1
+        - [ ] T2: Consumer
+        - [ ] T3: Gobbler
+        - [ ] T4: Devourer
+        - [ ] T5: Hungerer
+    - [ ] Add Float tree
+        * All-purpose air units
+        - [ ] T1
+        - [ ] T2: Hover
+        - [ ] T3: Glide
+        - [ ] T4: Fly
+        - [ ] T5: Orbit
