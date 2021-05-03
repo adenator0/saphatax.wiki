@@ -16,7 +16,6 @@ This task list will be updated as new requests are made.
     - [ ] Add Zero Point Hypercoolant
     - [x] Add Core: Talarus
     - [x] Add Shortsword
-    - [ ] Add Outbreak
     - [ ] Fix size of sound wave sprite
     - [ ] Add Orbiter
     - [x] Add Remote
