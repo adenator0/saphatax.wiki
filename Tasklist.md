@@ -26,3 +26,17 @@ This task list will be updated as new requests are made.
     - [ ] Add Magnamatus Unpacker
     - [ ] Add Magnamatus Solidifier
     - [ ] Add Magnitius
+    - [ ] Wrath of Everything -> Wrath of Reality
+        - [ ] Nerf to 1000000 d/t (damage per tick)
+        - [ ] Nerf debuff to 1000000 d/t
+        - [ ] Shrink to 5x5
+    - [ ] Add Obliterator
+        * Number.MAX_VALUE dmg
+        * Very wide and long laser
+        * 20 seconds of reload, 1200 ticks
+        * 10x10
+        * Sandbox only
+    - [ ] Add Ruined Destroyer
+        * "Abandoned because it was too strong. Serves as a great wall however."
+        * Can be made in regular gameplay
+        * Just a wall with the appearance of original Wrath of Everything
