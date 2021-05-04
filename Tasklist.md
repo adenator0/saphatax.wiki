@@ -23,8 +23,14 @@ This task list will be updated as new requests are made.
     * Flying tree, T1 explodes like crawler
     - [ ] T4: Mushroom
     - [ ] T5: cant get name
-- [ ] Add Gooper
-- [ ] Add Zero Point Hypercoolant
+- [ ] Add Gooper tree
+    * Primarily uses oil shots with damage
+    - [ ] T1
+    - [ ] T2: Oilex
+    - [ ] T3: Latablot
+    - [ ] T4: Tarduster
+    - [ ] T5: Behemurker
+- [x] Add Zero Point Hypercoolant
 - [x] Add Core: Talarus
 - [x] Add Shortsword
 - [ ] Fix size of sound wave sprite
