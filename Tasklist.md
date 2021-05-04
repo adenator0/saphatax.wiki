@@ -8,8 +8,8 @@ This task list will be updated as new requests are made.
     * Naval tree that is most effective against buildings
     - [ ] T2: Catapult
     - [ ] T3: Trebuchet
-    - [ ] T4: cant get name
-    - [ ] T5: cant get name
+    - [ ] T4: Torpedo
+    - [ ] T5: Nuke
 - [ ] Add depleted ohnoium walls
 - [ ] Add Slash tree
     * Melee tree that has sword-like weapons
