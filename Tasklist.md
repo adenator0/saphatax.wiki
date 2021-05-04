@@ -22,7 +22,7 @@ This task list will be updated as new requests are made.
 - [ ] Add Seed tree
     * Flying tree, T1 explodes like crawler
     - [ ] T4: Mushroom
-    - [ ] T5: cant get name
+    - [ ] T5: Fungus
 - [ ] Add Gooper tree
     * Primarily uses oil shots with damage
     - [ ] T1
