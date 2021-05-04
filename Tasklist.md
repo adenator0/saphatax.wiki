@@ -77,3 +77,8 @@ This task list will be updated as new requests are made.
     - [ ] T3: Firewake
     - [ ] T4: Flambust
     - [ ] T5: Charbrathre
+- [ ] Add more ammo for Launcher
+    - [ ] Spore Pods
+        * Just incendiary. thats it
+    - [ ] Thorium
+        * Biggum damage.
