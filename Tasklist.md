@@ -70,3 +70,10 @@ This task list will be updated as new requests are made.
     - [ ] T3: Glide
     - [ ] T4: Fly
     - [ ] T5: Orbit
+- [ ] Add Burner tree
+    * Slag-themed naval tree
+    - [ ] T1
+    - [ ] T2: Ember
+    - [ ] T3: Firewake
+    - [ ] T4: Flambust
+    - [ ] T5: Charbrathre
