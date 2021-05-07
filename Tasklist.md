@@ -21,7 +21,7 @@ This task list will be updated as new requests are made.
 - [ ] Add empowered ohnoium
 - [ ] Add Seed tree
     * Flying tree, T1 explodes like crawler
-    - [x] T4: Mushroom
+    - [ ] Nerf Mushroom
     - [ ] T5: Fungus
 - [ ] Add Gooper tree
     * Primarily uses oil shots with damage
@@ -82,3 +82,7 @@ This task list will be updated as new requests are made.
         * Just incendiary. thats it
     - [ ] Thorium
         * Biggum damage.
+- [ ] Add Stereo tree
+    * Fires bullets that look like sound waves
+- [ ] Nerf Phaser
+- [ ] Buff Gammacaster
