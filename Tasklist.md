@@ -21,7 +21,7 @@ This task list will be updated as new requests are made.
 - [ ] Add empowered ohnoium
 - [ ] Add Seed tree
     * Flying tree, T1 explodes like crawler
-    - [ ] T4: Mushroom
+    - [x] T4: Mushroom
     - [ ] T5: Fungus
 - [ ] Add Gooper tree
     * Primarily uses oil shots with damage
@@ -58,8 +58,8 @@ This task list will be updated as new requests are made.
     * Just a wall with the appearance of original Wrath of Everything
 - [ ] Add Biter tree
     * Primarily uses sap bullet types
-    - [ ] T1
-    - [ ] T2: Consumer
+    - [x] T1
+    - [x] T2: Consumer
     - [ ] T3: Gobbler
     - [ ] T4: Devourer
     - [ ] T5: Hungerer
