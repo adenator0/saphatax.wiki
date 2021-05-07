@@ -86,3 +86,6 @@ This task list will be updated as new requests are made.
     * Fires bullets that look like sound waves
 - [ ] Nerf Phaser
 - [ ] Buff Gammacaster
+- [ ] Add Farmland
+- [ ] Add Sprinkler
+- [ ] Add Large Farmland
