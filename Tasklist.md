@@ -99,3 +99,9 @@ This task list will be updated as new requests are made.
     - [ ] T4: Rammer
     - [ ] T5: Frenzy
 - [ ] Buff Shortsword
+- [ ] Add Avalanche
+    * Final iteration of Icicle, very powerful
+    * Takes cryofluid
+    * 8x8
+    * Very costly
+    * After Blizzard in research tree
