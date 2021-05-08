@@ -105,3 +105,6 @@ This task list will be updated as new requests are made.
     * 8x8
     * Very costly
     * After Blizzard in research tree
+    * 4000 health
+    * 4000 copper, 3600 lead, 4000 silicon, 6200 titanium, 2000 surge alloy, 800 uranium
+    * research cost: 12000 copper, 6000 lead, 8000 silicon, 20000 titanium, 3000 surge alloy, 1200 uranium
