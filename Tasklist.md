@@ -30,9 +30,6 @@ This task list will be updated as new requests are made.
     - [ ] T3: Latablot
     - [ ] T4: Tarduster
     - [ ] T5: Behemurker
-- [x] Add Zero Point Hypercoolant
-- [x] Add Core: Talarus
-- [x] Add Shortsword
 - [ ] Fix size of sound wave sprite
 - [ ] Add Orbiter
 - [x] Add Remote
@@ -84,8 +81,21 @@ This task list will be updated as new requests are made.
         * Biggum damage.
 - [ ] Add Stereo tree
     * Fires bullets that look like sound waves
+    - [ ] T1
+    - [ ] T2: Audio
+    - [ ] T3: Song
+    - [ ] T4: Beatbox
+    - [ ] T5: Dubstep
 - [ ] Nerf Phaser
 - [ ] Buff Gammacaster
 - [ ] Add Farmland
 - [ ] Add Sprinkler
 - [ ] Add Large Farmland
+- [ ] Add Spike
+    * Flying unit that attacks by dashing
+    - [ ] T1
+    - [ ] T2: Needle
+    - [ ] T3: Plug
+    - [ ] T4: Rammer
+    - [ ] T5: Frenzy
+- [ ] Buff Shortsword
