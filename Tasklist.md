@@ -32,7 +32,12 @@ This task list will be updated as new requests are made.
     - [ ] T5: Behemurker
 - [ ] Fix size of sound wave sprite
 - [ ] Add Orbiter
-- [x] Add Remote
+- [ ] Add Remote tree
+    * Boosting units that can control more units than normal
+    - [ ] T2: Controller
+    - [ ] T3: Overlooker
+    - [ ] T4: Overseer
+    - [ ] T5: Overlord
 - [x] Add Explosion drill
 - [ ] Add Magnamatus Press
 - [ ] Add Magnamatus
