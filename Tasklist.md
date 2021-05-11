@@ -99,7 +99,7 @@ This task list will be updated as new requests are made.
 - [ ] Add Spike
     * Flying unit that attacks by dashing
     - [x] T1
-    - [ ] T2: Needle
+    - [x] T2: Needle
     - [ ] T3: Plug
     - [ ] T4: Rammer
     - [ ] T5: Frenzy
