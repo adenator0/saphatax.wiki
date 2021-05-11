@@ -113,3 +113,10 @@ This task list will be updated as new requests are made.
     * 4000 health
     * 4000 copper, 3600 lead, 4000 silicon, 6200 titanium, 2000 surge alloy, 800 uranium
     * research cost: 12000 copper, 6000 lead, 8000 silicon, 20000 titanium, 3000 surge alloy, 1200 uranium
+- [ ] Add Larvae tree
+    * Bug-type tree, attacks by dashing
+    - [ ] T1
+    - [ ] T2: Grub
+    - [ ] T3: Worker
+    - [ ] T4: Soldier
+    - [ ] T5: Queen
