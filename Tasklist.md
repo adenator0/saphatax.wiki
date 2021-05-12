@@ -118,3 +118,13 @@ This task list will be updated as new requests are made.
     - [ ] T1 - miner type unit that flees upon hit
     - [ ] T2: Soldier - loses mining but can attack by lunging forward
     - [ ] T3: Queen - loses attack but can build, spawns previous units and supplies ammo
+- [ ] Add Fabricator Pads
+    * Factories for Saphatax units
+    * Use Fabricator Chips
+- [ ] Add Fabricator Chips
+    * Items used in Fabricator Pads
+- [ ] Add Anthills
+    * Factories for Worker, Soldier, and Queen
+    - [ ] Log - produces Worker
+    - [ ] Mound - produces Soldier and previous
+    - [ ] Nest - produces Queen and previous
