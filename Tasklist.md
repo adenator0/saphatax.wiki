@@ -128,3 +128,11 @@ This task list will be updated as new requests are made.
     - [ ] Log - produces Worker
     - [ ] Mound - produces Soldier and previous
     - [ ] Nest - produces Queen and previous
+- [ ] Add Sol
+    * Unbuildable unit
+    * Thin meltdown laser but long
+    * Homing missiles
+    * Giant flamethrowers
+- [ ] Add Luna
+    * Basically black foreshadow
+    * Laser like Corvus
