@@ -133,6 +133,7 @@ This task list will be updated as new requests are made.
     * Thin meltdown laser but long
     * Homing missiles
     * Giant flamethrowers
+    * Has crawler legs
 - [ ] Add Luna
     * Basically black foreshadow
     * Laser like Corvus
