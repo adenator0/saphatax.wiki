@@ -136,3 +136,4 @@ This task list will be updated as new requests are made.
 - [ ] Add Luna
     * Basically black foreshadow
     * Laser like Corvus
+- [ ] Add Asteroid - A 1x1 turret which fires small light balls, like.. .. impulse! thats it but like impulse shots. 24 dmg and fast shots, only takes power, has 100 hp. 2: starlight-A 2x2 turret which fires larger bullets 3 at a time, power only, 30 dmg per shot has 500 hp. 3: Supernova-3x3 turret with a ring of shots (8 in each direction) fast, power only, 50 dmg per shot, long range, spins when firing, 1200 hp. 4: Galaxy-5x5 turret which shoots beams like meltdown but thinner and longer, shoots 4 at a time in all 4 directions and spins while firing, power only, slightly higher dmg than meltdown, 3k hp, also has a passive heal and gives a custom effect; Time warp-20d/s and slows movement 50%.
