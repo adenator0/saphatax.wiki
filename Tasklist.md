@@ -20,7 +20,7 @@ This task list will be updated as new requests are made.
 - [ ] Add empowered ohnoium
 - [ ] Add Seed tree
     * Flying tree, T1 explodes like crawler
-    - [ ] Nerf Mushroom
+    - [x] Nerf Mushroom
     - [ ] T5: Fungus
 - [ ] Add Gooper tree
     * Primarily uses oil shots with damage
@@ -85,7 +85,6 @@ This task list will be updated as new requests are made.
         * Biggum damage.
 - [ ] Add Stereo tree
     * Fires bullets that look like sound waves
-    - [ ] T1
     - [ ] T2: Audio
     - [ ] T3: Song
     - [ ] T4: Beatbox
@@ -120,7 +119,7 @@ This task list will be updated as new requests are made.
 - [ ] Add Fabricator Pads
     * Factories for Saphatax units
     * Use Fabricator Chips
-- [ ] Add Fabricator Chips
+- [x] Add Fabricator Chips
     * Items used in Fabricator Pads
 - [ ] Add Anthills
     * Factories for Worker, Soldier, and Queen
@@ -137,3 +136,10 @@ This task list will be updated as new requests are made.
     * Basically black foreshadow
     * Laser like Corvus
 - [ ] Add Asteroid - A 1x1 turret which fires small light balls, like.. .. impulse! thats it but like impulse shots. 24 dmg and fast shots, only takes power, has 100 hp. 2: starlight-A 2x2 turret which fires larger bullets 3 at a time, power only, 30 dmg per shot has 500 hp. 3: Supernova-3x3 turret with a ring of shots (8 in each direction) fast, power only, 50 dmg per shot, long range, spins when firing, 1200 hp. 4: Galaxy-5x5 turret which shoots beams like meltdown but thinner and longer, shoots 4 at a time in all 4 directions and spins while firing, power only, slightly higher dmg than meltdown, 3k hp, also has a passive heal and gives a custom effect; Time warp-20d/s and slows movement 50%.
+- [ ] Add Magneta Tree
+    * Magnetic units that fire magnetic projectiles
+    - [ ] T1 - 25 silicon, 20 lead, 1 base fabricator chip, 20 seconds. 170 HP
+    - [ ] T2: Repel - Has a pushing radius while shooting. 430 HP
+    - [ ] T3: Aura - Four legs, also fires impulsive missiles and has a pushing radius while shooting. 980 HP
+    - [ ] T4: Stabilizar - Six legs, repeatedly fires magnetic bullets that slow enemy units down, also fires impulsive missiles that frag into sparks. 1760 HP
+    - [ ] T5: Lodestorn - Eight seemingly floating legs, fires magnetic artillery that pulls in enemy units for an airstrike, also fires impulsive missiles that make enemy units unable to move and frag into sparks. 7890 HP
