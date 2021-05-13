@@ -2,7 +2,6 @@
 This task list will be updated as new requests are made.
 
 ***
-- [ ] _**Add units to vanilla factories**_
 - [ ] Revamp effects
 - [ ] Add Siege tree
     * Naval tree that is most effective against buildings
