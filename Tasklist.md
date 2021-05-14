@@ -143,3 +143,8 @@ This task list will be updated as new requests are made.
     - [ ] T3: Aura - Four legs, also fires impulsive missiles and has a pushing radius while shooting. 980 HP
     - [ ] T4: Stabilizar - Six legs, repeatedly fires magnetic bullets that slow enemy units down, also fires impulsive missiles that frag into sparks. 1760 HP
     - [ ] T5: Lodestorn - Eight seemingly floating legs, fires magnetic artillery that pulls in enemy units for an airstrike, also fires impulsive missiles that make enemy units unable to move and frag into sparks. 7890 HP
+- [ ] Add Roadspikes
+    * 2x2
+    * Looks like thorns
+    * High damage to ground units that walk on it
+    * Not targeted?
