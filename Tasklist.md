@@ -30,7 +30,7 @@ This task list will be updated as new requests are made.
     - [ ] T4: Tarduster
     - [ ] T5: Behemurker
 - [ ] Fix size of sound wave sprite
-- [ ] Add Orbiter
+- [ ] Add Orbiter - i have no idea
 - [ ] Add Remote tree
     * Boosting units that can control more units than normal
     - [ ] T2: Controller
