@@ -148,3 +148,13 @@ This task list will be updated as new requests are made.
     * Looks like thorns
     * High damage to ground units that walk on it
     * Not targeted?
+- [ ] Add Floating Conveyor
+    * Conveyor but can be placed on liquid tiles
+    * 2 copper, 1 metaglass
+- [ ] Add Windmill
+    * 3x3
+    * Generates power based on empty space
+    * 2 blocks of range
+    * Max output higher than solar panel output
+    * More power during storm-related weather
+    * Copper, lead, and metaglass
