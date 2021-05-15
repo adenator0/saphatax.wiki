@@ -102,6 +102,10 @@ This task list will be updated as new requests are made.
     - [ ] T4: Rammer
     - [ ] T5: Frenzy
 - [ ] Buff Shortsword
+    * Health
+    * Speed
+    * Range
+    * Titanium mining
 - [ ] Add Avalanche
     * Final iteration of Icicle, very powerful
     * Takes cryofluid
@@ -121,6 +125,7 @@ This task list will be updated as new requests are made.
     * Use Fabricator Chips
 - [x] Add Fabricator Chips
     * Items used in Fabricator Pads
+- [ ] Add Fabricator Chip Crafters
 - [ ] Add Anthills
     * Factories for Worker, Soldier, and Queen
     - [ ] Log - produces Worker
@@ -148,7 +153,7 @@ This task list will be updated as new requests are made.
     * Looks like thorns
     * High damage to ground units that walk on it
     * Not targeted?
-- [ ] Add Floating Conveyor
+- [x] Add Floating Conveyor
     * Conveyor but can be placed on liquid tiles
     * 2 copper, 1 metaglass
 - [ ] Add Windmill
