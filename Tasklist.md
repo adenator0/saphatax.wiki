@@ -67,7 +67,7 @@ This task list will be updated as new requests are made.
     - [ ] T5: Hungerer
 - [ ] Add Float tree
     * All-purpose air tree
-    - [ ] T1
+    - [x] T1
     - [ ] T2: Hover
     - [ ] T3: Glide
     - [ ] T4: Fly
