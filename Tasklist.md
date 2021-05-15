@@ -163,3 +163,7 @@ This task list will be updated as new requests are made.
     * Max output higher than solar panel output
     * More power during storm-related weather
     * Copper, lead, and metaglass
+- [ ] Add Poison Distiller
+    * Extracts Poison from spore pods
+- [ ] Add Injector
+    * Fires needle-like projectiles that apply corroded (which is poison status effect)
