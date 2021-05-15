@@ -61,7 +61,7 @@ This task list will be updated as new requests are made.
     * Primarily uses sap bullet types
     - [ ] Shrink Biter's feet
     - [ ] Nerf Biter's range
-    - [x] T2: Consumer
+    - [ ] Add more weapons for Biter and Consumer
     - [ ] T3: Gobbler
     - [ ] T4: Devourer
     - [ ] T5: Hungerer
