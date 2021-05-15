@@ -96,8 +96,7 @@ This task list will be updated as new requests are made.
 - [ ] Add Large Farmland
 - [ ] Add Spike
     * Flying unit that attacks by dashing
-    - [x] T1
-    - [x] T2: Needle
+    - [ ] Visually improve Needle
     - [ ] T3: Plug
     - [ ] T4: Rammer
     - [ ] T5: Frenzy
