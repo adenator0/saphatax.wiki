@@ -59,7 +59,8 @@ This task list will be updated as new requests are made.
     * Just a wall with the appearance of original Wrath of Everything
 - [ ] Add Biter tree
     * Primarily uses sap bullet types
-    - [x] T1
+    - [ ] Shrink Biter's feet
+    - [ ] Nerf Biter's range
     - [x] T2: Consumer
     - [ ] T3: Gobbler
     - [ ] T4: Devourer
