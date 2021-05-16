@@ -95,13 +95,13 @@ This task list will be updated as new requests are made.
 - [ ] Add Farmland
 - [ ] Add Sprinkler
 - [ ] Add Large Farmland
-- [ ] Add Spike
+- [x] Add Spike
     * Flying unit that attacks by dashing
-    - [ ] Visually improve Needle
+    - [x] Visually improve Needle
     - [ ] T3: Plug
     - [ ] T4: Rammer
     - [ ] T5: Frenzy
-- [ ] Buff Shortsword
+- [x] Buff Shortsword
     * Health
     * Speed
     * Range
