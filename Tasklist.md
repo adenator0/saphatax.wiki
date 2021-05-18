@@ -167,3 +167,10 @@ This task list will be updated as new requests are made.
     * Extracts Poison from spore pods
 - [ ] Add Injector
     * Fires needle-like projectiles that apply corroded (which is poison status effect)
+- [ ] Combust line
+T1-Combust: Small flying unit. Has 200 hp. Same speed as crawler. Explodes the same way as a combustion gen with blast(same amount of time until it booms too).
+T2-Incinerate: Medium flying unit. Has 250 hp. Same speed as zenith. Explodes like a crawler filled with pyra and blast combined.
+T3-Explode: Large flying unit. Has 400 hp. Slightly faster then quad. Explodes like a vault filled with blast, pyra, and spore pods.
+T4-ICBM: Massive flying unit. Has 1200 hp. Slightly slower then antumbra. Explodes with the power of a thorium reactor, except also with fire and impact's visuals.
+T5-Tsar Bomba: A rather small t5, about the size of zenith. Has 500 hp. Whole line is all black. Same speed as gamma. Explodes with the same force as a nuke schem, but incindiary, 2x range, 5 nukes compressed into one, generally, will oneshot anything and everything cought. THIS UNIT IS PRIORITIZED OVER EVERYTHING AND ANYTHING ELSE IN TARGETING. WHEN THIS LINE DIES, THEY DO NOT MAKE THEIR EXPLOSIONS.
+Also new factory for them-Nuclear production facility: An 8x8 block which looks like the interplanetary accelerator. has 5k hp. Can select any of the units in the line, will produce them on its own when supplied 10k power, no other items needed, adds another 5k power for each unit in the line's tier (example: t1 10k power, t5 30k power) Feel free to balance this line as you wish ;)
